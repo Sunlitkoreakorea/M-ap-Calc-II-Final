@@ -392,7 +392,7 @@ td.num,th.num{font-variant-numeric:tabular-nums}
 
 <!-- ===================== MAIN ===================== -->
 <main>
-<div class="tabs" id="tabs"><button class="arr" id="tPrev" aria-label="이전 페이지">‹</button><div class="tl" id="tabList"></div><button class="arr" id="tNext" aria-label="다음 페이지">›</button><span class="sep"></span><button id="tMode" title="페이지 넘기기 / 전체 스크롤 전환">📖 전체 보기</button></div>
+<div class="tabs" id="tabs"><button class="arr" id="tPrev" aria-label="이전 페이지">‹</button><div class="tl" id="tabList"></div><button class="arr" id="tNext" aria-label="다음 페이지">›</button><span class="sep"></span><button id="tMode" title="페이지 넘기기 / 전체 스크롤 전환">📖 전체 보기</button><span data-sync-slot></span></div>
 <div class="hero">
   <h1>4.7 – 7.3 시험 직전 학습 노트</h1>
   <p>단원 → 소제목(교재 ■ 표시) → 개념 순서로 정리했습니다. 정의·정리는 색 박스, 예제는 클릭해서 풀이를 펼쳐 보세요.</p>
@@ -5094,5 +5094,6 @@ function renderMath(){
 window.addEventListener('load',renderMath);
 
 </script>
+<script src="/sync/sync.js" defer></script>
 </body>
 </html>
